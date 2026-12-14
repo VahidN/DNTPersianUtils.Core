@@ -36,6 +36,7 @@ PM> Install-Package DNTPersianUtils.Core
 |تبدیل عدد انگلیسی به فارسی|123.ToPersianNumbers()|۱۲۳|
 |آیا عبارت مدنظر حاوی حروف فارسی است؟|"Abc تست".ContainsFarsi()|true|
 |اصلاح ي و ك عربی به فارسی|"سنجاقك آبي".ApplyCorrectYeKe()|سنجاقک آبی|
+|نرمال‌سازی اتلافیِ جست‌وجوی فارسی/کردی (فقط برای کلید جست‌وجو)|"قەوە".NormalizePersoArabicSearchText()|قهوه|
 |راست به چپ کردن یک متن ساده مخلوط برای نمایش در محیط‌های چپ به راست مانند فید خوان‌ها|"سلام Abc".ApplyRle()|Abc سلام|
 |محاسبه سن|DateTime.Now.AddYears(-9).GetAge()|9|
 |آیا تاریخ و زمان مدنظر آغاز سال نوی شمسی است؟|dt.IsStartOfNewYear()|true/false|
