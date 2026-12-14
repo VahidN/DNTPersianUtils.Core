@@ -7598,6 +7598,28 @@ references:
   isSpec: "True"
   fullName: DNTPersianUtils.Core.PersianYear.StartDateOnly
   nameWithType: PersianYear.StartDateOnly
+- uid: DNTPersianUtils.Core.PersoArabicSearchNormalizer
+  name: PersoArabicSearchNormalizer
+  href: api/DNTPersianUtils.Core.PersoArabicSearchNormalizer.html
+  commentId: T:DNTPersianUtils.Core.PersoArabicSearchNormalizer
+  fullName: DNTPersianUtils.Core.PersoArabicSearchNormalizer
+  nameWithType: PersoArabicSearchNormalizer
+- uid: DNTPersianUtils.Core.PersoArabicSearchNormalizer.NormalizePersoArabicSearchText(System.String)
+  name: NormalizePersoArabicSearchText(string?)
+  href: api/DNTPersianUtils.Core.PersoArabicSearchNormalizer.html#DNTPersianUtils_Core_PersoArabicSearchNormalizer_NormalizePersoArabicSearchText_System_String_
+  commentId: M:DNTPersianUtils.Core.PersoArabicSearchNormalizer.NormalizePersoArabicSearchText(System.String)
+  name.vb: NormalizePersoArabicSearchText(String)
+  fullName: DNTPersianUtils.Core.PersoArabicSearchNormalizer.NormalizePersoArabicSearchText(string?)
+  fullName.vb: DNTPersianUtils.Core.PersoArabicSearchNormalizer.NormalizePersoArabicSearchText(String)
+  nameWithType: PersoArabicSearchNormalizer.NormalizePersoArabicSearchText(string?)
+  nameWithType.vb: PersoArabicSearchNormalizer.NormalizePersoArabicSearchText(String)
+- uid: DNTPersianUtils.Core.PersoArabicSearchNormalizer.NormalizePersoArabicSearchText*
+  name: NormalizePersoArabicSearchText
+  href: api/DNTPersianUtils.Core.PersoArabicSearchNormalizer.html#DNTPersianUtils_Core_PersoArabicSearchNormalizer_NormalizePersoArabicSearchText_
+  commentId: Overload:DNTPersianUtils.Core.PersoArabicSearchNormalizer.NormalizePersoArabicSearchText
+  isSpec: "True"
+  fullName: DNTPersianUtils.Core.PersoArabicSearchNormalizer.NormalizePersoArabicSearchText
+  nameWithType: PersoArabicSearchNormalizer.NormalizePersoArabicSearchText
 - uid: DNTPersianUtils.Core.PostalCode
   name: PostalCode
   href: api/DNTPersianUtils.Core.PostalCode.html

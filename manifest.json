@@ -1,5 +1,5 @@
 {
-  "docfx_version": "2.81.0+ba844df625370a6bd7c1ecab0d0ec4d1d9128ac4",
+  "docfx_version": "2.82.0+313077c44426d596596696a799f0d672bf347920",
   "source_base_path": "D:/a/DNTPersianUtils.Core/DNTPersianUtils.Core/docs",
   "xrefmap": "xrefmap.yml",
   "files": [
@@ -1018,6 +1018,20 @@
       "IsMRef": true,
       "Title": "DNTPersianUtils.Core.PersianYear",
       "Summary": "<p sourcefile=\"api/DNTPersianUtils.Core.PersianYear.yml\" sourcestartlinenumber=\"1\">اجزای سال شمسی</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/DNTPersianUtils.Core.PersoArabicSearchNormalizer.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/DNTPersianUtils.Core.PersoArabicSearchNormalizer.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "DNTPersianUtils.Core.PersoArabicSearchNormalizer",
+      "Summary": "<p sourcefile=\"api/DNTPersianUtils.Core.PersoArabicSearchNormalizer.yml\" sourcestartlinenumber=\"1\">Creates search keys for Persian text that may contain selected Kurdish script variants.</p>\n"
     },
     {
       "type": "ManagedReference",
