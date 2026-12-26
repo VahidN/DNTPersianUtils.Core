@@ -53,17 +53,17 @@ public static class EquinoxCalculator
 
                     break;
                 case SunEvent.SummerSolstice:
-                    julianEphemerisDay = 2451716.56767 + 365241.62603 * y + 0.00325 * (y * y) - 0.00888 * (y * y * y) -
+                    julianEphemerisDay = 2451716.56767 + 365241.62603 * y + 0.00325 * (y * y) + 0.00888 * (y * y * y) -
                                          0.00030 * (y * y * y * y);
 
                     break;
                 case SunEvent.AutumnalEquinox:
-                    julianEphemerisDay = 2451810.21715 + 365242.01767 * y + 0.11575 * (y * y) - 0.00337 * (y * y * y) -
+                    julianEphemerisDay = 2451810.21715 + 365242.01767 * y - 0.11575 * (y * y) + 0.00337 * (y * y * y) +
                                          0.00078 * (y * y * y * y);
 
                     break;
                 case SunEvent.WinterSolstice:
-                    julianEphemerisDay = 2451900.05952 + 365242.74049 * y + 0.06223 * (y * y) - 0.00823 * (y * y * y) -
+                    julianEphemerisDay = 2451900.05952 + 365242.74049 * y - 0.06223 * (y * y) - 0.00823 * (y * y * y) +
                                          0.00032 * (y * y * y * y);
 
                     break;
@@ -78,22 +78,22 @@ public static class EquinoxCalculator
             switch (sunEvent)
             {
                 case SunEvent.VernalEquinox:
-                    julianEphemerisDay = 1721139.29189 + 365242.13740 * y + 0.06134 * (y * y) - 0.00111 * (y * y * y) -
+                    julianEphemerisDay = 1721139.29189 + 365242.13740 * y + 0.06134 * (y * y) + 0.00111 * (y * y * y) -
                                          0.00071 * (y * y * y * y);
 
                     break;
                 case SunEvent.SummerSolstice:
-                    julianEphemerisDay = 1721233.25401 + 365241.72562 * y + 0.05323 * (y * y) - 0.00907 * (y * y * y) -
+                    julianEphemerisDay = 1721233.25401 + 365241.72562 * y - 0.05323 * (y * y) + 0.00907 * (y * y * y) +
                                          0.00025 * (y * y * y * y);
 
                     break;
                 case SunEvent.AutumnalEquinox:
-                    julianEphemerisDay = 1721325.70455 + 365242.49558 * y + 0.11677 * (y * y) - 0.00297 * (y * y * y) -
+                    julianEphemerisDay = 1721325.70455 + 365242.49558 * y - 0.11677 * (y * y) - 0.00297 * (y * y * y) +
                                          0.00074 * (y * y * y * y);
 
                     break;
                 case SunEvent.WinterSolstice:
-                    julianEphemerisDay = 1721414.39987 + 365242.88257 * y + 0.00769 * (y * y) - 0.00933 * (y * y * y) -
+                    julianEphemerisDay = 1721414.39987 + 365242.88257 * y - 0.00769 * (y * y) - 0.00933 * (y * y * y) -
                                          0.00006 * (y * y * y * y);
 
                     break;
@@ -219,7 +219,7 @@ public static class EquinoxCalculator
            45 * Math.Cos(Deg2Radian * 247.54 + Deg2Radian * (29929.562 * julianCenturies)) +
            44 * Math.Cos(Deg2Radian * 325.15 + Deg2Radian * (31555.956 * julianCenturies)) +
            29 * Math.Cos(Deg2Radian * 60.93 + Deg2Radian * (4443.417 * julianCenturies)) +
-           28 * Math.Cos(Deg2Radian * 155.12 + Deg2Radian * (67555.328 * julianCenturies)) +
+           18 * Math.Cos(Deg2Radian * 155.12 + Deg2Radian * (67555.328 * julianCenturies)) +
            17 * Math.Cos(Deg2Radian * 288.79 + Deg2Radian * (4562.452 * julianCenturies)) +
            16 * Math.Cos(Deg2Radian * 198.04 + Deg2Radian * (62894.029 * julianCenturies)) +
            14 * Math.Cos(Deg2Radian * 199.76 + Deg2Radian * (31436.921 * julianCenturies)) +
