@@ -7,6 +7,42 @@ namespace DNTPersianUtils.Core.Tests;
 public class DateTimeUtilsTests
 {
     [TestMethod]
+    public void Test_GetNext_And_GetPrevious_Return_Requested_Weekday_At_Midnight()
+    {
+        var monday = new DateTime(2026, 12, 28, 14, 30, 0);
+
+        Assert.AreEqual(new DateTime(2027, 1, 1), monday.GetNext(DayOfWeek.Friday));
+        Assert.AreEqual(new DateTime(2026, 12, 25), monday.GetPrevious(DayOfWeek.Friday));
+        Assert.AreEqual(new DateTime(2027, 1, 3), monday.GetNext(DayOfWeek.Sunday));
+        Assert.AreEqual(new DateTime(2026, 12, 27), monday.GetPrevious(DayOfWeek.Sunday));
+    }
+
+    [TestMethod]
+    public void Test_GetNext_And_GetPrevious_Include_Today_With_Time()
+    {
+        var sunday = new DateTime(2027, 1, 3, 14, 30, 0);
+
+        Assert.AreEqual(sunday, sunday.GetNext(DayOfWeek.Sunday));
+        Assert.AreEqual(sunday, sunday.GetPrevious(DayOfWeek.Sunday));
+    }
+
+    [TestMethod]
+    public void Test_GetNext_Excludes_Today()
+    {
+        var sunday = new DateTime(2027, 1, 3, 14, 30, 0);
+
+        Assert.AreEqual(new DateTime(2027, 1, 10), sunday.GetNext(DayOfWeek.Sunday, includeToday: false));
+    }
+
+    [TestMethod]
+    public void Test_GetPrevious_Excludes_Today()
+    {
+        var sunday = new DateTime(2027, 1, 3, 14, 30, 0);
+
+        Assert.AreEqual(new DateTime(2026, 12, 27), sunday.GetPrevious(DayOfWeek.Sunday, includeToday: false));
+    }
+
+    [TestMethod]
     public void Test_GetAge_Returns_Correct_Age()
     {
         var now = DateTime.UtcNow;
