@@ -72,4 +72,18 @@ public class DateTimeUtilsTests
         var actualAge = dt.GetAge();
         Assert.AreEqual(39, actualAge);
     }
+
+    [TestMethod]
+    public void Test_IsLastDayOfTheMonth_Returns_True_With_Any_Time()
+    {
+       var esfand29 = new DateTime(2026, 3, 20, 14, 30, 0);
+       Assert.IsTrue(esfand29.IsLastDayOfTheMonth());
+    }
+
+    [TestMethod]
+    public void Test_IsLastDayOfTheMonth_Returns_False_For_Previous_Day()
+    {
+       var esfand28 = new DateTime(2026, 3, 19);
+       Assert.IsFalse(esfand28.IsLastDayOfTheMonth());
+    }    
 }
