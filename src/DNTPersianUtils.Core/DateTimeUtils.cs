@@ -390,12 +390,7 @@ public static class DateTimeUtils
     {
         if (dt.DayOfWeek == dayOfWeek)
         {
-            if (includeToday)
-            {
-                return dt;
-            }
-
-            dt = dt.AddDays(value: 1);
+            return includeToday ? dt : dt.AddDays(value: -7).Date;
         }
 
         var diff = (7 + (dt.DayOfWeek - dayOfWeek)) % 7;
@@ -442,15 +437,12 @@ public static class DateTimeUtils
     {
         if (dt.DayOfWeek == dayOfWeek)
         {
-            if (includeToday)
-            {
-                return dt;
-            }
-
-            dt = dt.AddDays(value: -1);
+            return includeToday ? dt : dt.AddDays(value: 7).Date;
         }
 
-        return dt.AddDays(DayOfWeek.Saturday - dt.DayOfWeek).Date;
+        var diff = (7 + (dayOfWeek - dt.DayOfWeek)) % 7;
+
+        return dt.AddDays(diff).Date;
     }
 
 #if NET11_0 || NET10_0
