@@ -220,12 +220,11 @@ public static class DateTimeUtils
     ///     Returns whether the given date is the last day of the Persian month
     /// </summary>
     public static bool IsLastDayOfTheMonth(this DateTime dateTime)
-        => dateTime == new PersianCalendar().ToDateTime(dateTime.Year, dateTime.Month, day: 1,
-                hour: 0, minute: 0, second: 0,
-                millisecond: 0)
-            .AddMonths(months: 1)
-            .AddDays(value: -1);
-
+    {
+       var calendar = new PersianCalendar();
+       return calendar.GetMonth(dateTime) != calendar.GetMonth(dateTime.AddDays(1));
+    }
+    
 #if NET11_0 || NET10_0
     /// <summary>
     ///     Returns whether the given date is the last day of the Persian month
