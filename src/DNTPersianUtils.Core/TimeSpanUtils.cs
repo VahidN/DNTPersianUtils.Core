@@ -76,6 +76,7 @@ public static class TimeSpanUtils
             // 4 weeks is 1 month
             case 4 when has362Days is false:
                 months++;
+                days = 0; // these days are now counted as the added month
 
                 break;
             case -4 when has362Days is false:

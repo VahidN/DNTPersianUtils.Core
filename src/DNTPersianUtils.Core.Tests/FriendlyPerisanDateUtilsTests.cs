@@ -101,6 +101,16 @@ public class FriendlyPersianDateUtilsTests
     }
 
     [TestMethod]
+    [DataRow(28, "\u202bیک ماه")]
+    [DataRow(58, "\u202bدو ماه")]
+    [DataRow(59, "\u202bدو ماه")]
+    [DataRow(362, "\u202bیازده ماه و بیست و هشت روز")]
+    [DataRow(365, "\u202bیک سال")]
+    [DataRow(366, "\u202bیک سال و یک روز")]
+    public void Test_ToFriendlyPersianTimeSpanString_Does_Not_Count_Rounded_Days_Twice(int days, string expected)
+        => Assert.AreEqual(expected, TimeSpan.FromDays(days).ToFriendlyPersianTimeSpanString());
+
+    [TestMethod]
     public void Test_ToFriendlyPersianDateTextify_Example_1_Works()
     {
         var dt = new DateTime(year: 1387, month: 8, day: 3, hour: 1, minute: 1, second: 1, new PersianCalendar());
